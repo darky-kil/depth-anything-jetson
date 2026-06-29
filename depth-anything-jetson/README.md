@@ -4,6 +4,8 @@ Real-time monocular depth estimation on edge hardware using Meta's Depth Anythin
 
 ![demo](assets/demo.gif)
 
+<img width="728" height="406" alt="image" src="https://github.com/user-attachments/assets/a2d163fa-7d3b-4296-8f94-2549ceea9928" />
+
 ## What it does
 Takes a standard webcam feed and outputs a live depth map — estimating how far each pixel is from the camera using a single monocular camera. No stereo camera, no LiDAR, no RealSense needed.
 
